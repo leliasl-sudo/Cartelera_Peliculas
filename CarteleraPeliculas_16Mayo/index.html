@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cartelera de Películas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-grid">
+            <div class="brand">
+                <h1>🎬 Cartelera</h1>
+                <p class="tag">Estrenos, clásicos y recomendaciones</p>
+            </div>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="btn btn-toggle" aria-label="Cambiar tema">🌈</button>
+                <input id="search" class="search" type="search" placeholder="Buscar título, género o ubicación..." />
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">Tu guía visual de películas</h2>
+                <p class="hero-lead">Descubre qué ver hoy con reseñas, carteleras y sinopsis.</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div id="status" class="status">Cargando cartelera...</div>
+            <div id="contenedorPeliculas" class="peliculas"></div>
+        </div>
+    </main>
+
+    <div id="modal" class="modal hidden" aria-hidden="true">
+        <div class="modal-overlay" data-close></div>
+        <div class="modal-card">
+            <button class="modal-close" data-close aria-label="Cerrar">✕</button>
+            <img id="modal-img" src="" alt="" />
+            <div class="modal-details">
+                <h2 id="modal-title"></h2>
+                <p class="meta" id="modal-meta"></p>
+                <p id="modal-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">Hecho con ❤️ · Planta tu próxima sesión de cine</div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
